@@ -2,19 +2,22 @@
 
 🎓 Estudante de Ciência da Computação
 
-💻 Desenvolvedor de Software com foco em Backend
+💻 Desenvolvedor de Software
 
-🚀 Atualmente trabalhando com Python, FastAPI, APIs REST, SQL e automações
+🚀 Atualmente atuando com automações em Python e desenvolvendo projetos voltados para aplicações web, APIs e banco de dados.
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de Ciência da Computação e apaixonado por tecnologia, desenvolvimento de software e resolução de problemas.
+Sou estudante de Ciência da Computação e apaixonado por tecnologia, inovação e resolução de problemas.
 
-Atualmente atuo desenvolvendo automações e soluções internas, além de estudar e desenvolver projetos próprios focados em arquitetura backend, APIs e banco de dados.
+Atualmente atuo desenvolvendo automações e soluções internas, aplicando Python para otimizar processos e gerar ganhos de produtividade no ambiente corporativo.
 
-Tenho experiência com desenvolvimento em Python, construção de APIs com FastAPI, modelagem de banco de dados, automações corporativas e aplicações web.
+Ao longo da minha trajetória, venho ampliando meus conhecimentos em desenvolvimento de aplicações, APIs, banco de dados e desenvolvimento web. Tenho experiência com Python, JavaScript, React, SQL e NoSQL.
+
+Também desenvolvo projetos pessoais e acadêmicos, onde aplico conceitos de arquitetura de software, modelagem de dados e boas práticas de desenvolvimento, sempre buscando transformar ideias em soluções úteis e escaláveis.
+
 
 ---
 
@@ -59,10 +62,6 @@ Marketplace para bazares e instituições beneficentes.
 
 Sistema web para gerenciamento de bazares desenvolvido com React, FastAPI e PostgreSQL.
 
-### Backend Lab
-
-Projeto pessoal para estudo de arquitetura backend, autenticação, banco de dados e boas práticas de desenvolvimento.
-
 ---
 
 ## 📚 Atualmente estudando
@@ -72,10 +71,12 @@ Projeto pessoal para estudo de arquitetura backend, autenticação, banco de dad
 * PostgreSQL
 * Docker
 * Design de APIs REST
+* JavaScript
+* React
 * Boas práticas de desenvolvimento
 
 ---
 
 ## 🎯 Objetivo
 
-Evoluir como desenvolvedor backend, construindo aplicações robustas, APIs escaláveis e soluções que gerem valor real para usuários e empresas.
+Evoluir continuamente como desenvolvedor de software, construindo aplicações escaláveis, soluções úteis e produtos que gerem valor real para pessoas e empresas.
