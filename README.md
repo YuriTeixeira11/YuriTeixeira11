@@ -1,16 +1,81 @@
-## Hi there 👋
+# Olá, eu sou Yuri Hayakawa 👋
 
-<!--
-**YuriTeixeira11/YuriTeixeira11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação
 
-Here are some ideas to get you started:
+💻 Desenvolvedor de Software com foco em Backend
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Atualmente trabalhando com Python, FastAPI, APIs REST, SQL e automações
+
+---
+
+## 👨‍💻 Sobre mim
+
+Sou estudante de Ciência da Computação e apaixonado por tecnologia, desenvolvimento de software e resolução de problemas.
+
+Atualmente atuo desenvolvendo automações e soluções internas, além de estudar e desenvolver projetos próprios focados em arquitetura backend, APIs e banco de dados.
+
+Tenho experiência com desenvolvimento em Python, construção de APIs com FastAPI, modelagem de banco de dados, automações corporativas e aplicações web.
+
+---
+
+## 🚀 Tecnologias
+
+### Backend
+
+* Python
+* FastAPI
+* SQLAlchemy
+* REST APIs
+
+### Banco de Dados
+
+* PostgreSQL
+* SQL
+* NoSQL
+
+### Frontend
+
+* React
+* JavaScript
+* HTML
+* CSS
+
+### Ferramentas
+
+* Git
+* GitHub
+* Docker (em aprendizado)
+* Power BI
+
+---
+
+## 📌 Projetos
+
+### BazarHub
+
+Marketplace para bazares e instituições beneficentes.
+
+### Bazar Sebrae
+
+Sistema web para gerenciamento de bazares desenvolvido com React, FastAPI e PostgreSQL.
+
+### Backend Lab
+
+Projeto pessoal para estudo de arquitetura backend, autenticação, banco de dados e boas práticas de desenvolvimento.
+
+---
+
+## 📚 Atualmente estudando
+
+* Arquitetura Backend
+* FastAPI
+* PostgreSQL
+* Docker
+* Design de APIs REST
+* Boas práticas de desenvolvimento
+
+---
+
+## 🎯 Objetivo
+
+Evoluir como desenvolvedor backend, construindo aplicações robustas, APIs escaláveis e soluções que gerem valor real para usuários e empresas.
